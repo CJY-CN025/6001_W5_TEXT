@@ -2,7 +2,7 @@ import joblib
 import gradio as gr
 vectorizer=joblib.load('vectorizer.pkl')
 model=joblib.load('model.pkl')
-def predict(q):
+def predict(headlien):
   X_emb=vectorizer.transform([q])
   pred=model.predict(X_emb)
   return(pred[0])
